@@ -1,0 +1,19 @@
+activation_key = "alt+m"
+
+[navigation_keys]
+left = "h"
+down = "j"
+up = "k"
+right = "l"
+
+[click_keys]
+left_click = "a"
+middle_click = "m"
+right_click = "f"
+
+[display]
+show_borders = true
+border_color = "#FF0000"
+border_width = 2
+highlight_color = "#00FF00"
+background_alpha = 64
